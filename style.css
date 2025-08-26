@@ -1,0 +1,39 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 0;
+    margin: 0;
+    letter-spacing: 1.2px;
+    line-height: 20px;
+}
+.Main-Section{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+.Side-Section{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    max-width: 25vw;
+    height: 140vh;
+    margin: 0 auto;
+    text-align: left;
+    border: 2px solid black;
+    font-size: 10px;
+    font-weight: 400;
+}
+.Side-Section h1,h2{
+    padding-bottom: 10px;
+    border-bottom: 2px solid black;
+    cursor: pointer;
+}
+.First ,.Second , .Third , .Fourth ,.fifth{
+    padding-bottom: 30px;
+    padding-top: 20px;
+}
+.prgram{
+    font-size: large;
+    font-weight: 300;
+    background: gray;
+
+}
